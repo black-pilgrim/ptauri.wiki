@@ -1,5 +1,4 @@
 This site is for general discussion, such as:
- - Gameplay Elements
 
 ## General Gameplay
  - 4-player coop shooter
