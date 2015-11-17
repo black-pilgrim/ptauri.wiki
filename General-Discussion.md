@@ -6,6 +6,21 @@ This site is for general discussion, such as:
   - Each class has one special ability (ultimate)
  - Maybe Multiplayer via Steam
 
+## Game-Rules
+We need to discuss the game's basic rules:
+ - Is there a time-limit for each level?
+ - What happens if everybody dies?
+ - Can other teammates be resurrected (by anybody/medic only)?
+ - How do you obtain weapons? (fix on every start/chosen before map load/skill-tree)?
+ - When is a game lost?
+ - What happens when a game is lost?
+ - Is there friendlyfire (or an option to enable/disable)?
+ - Do you respawn, when you die?
+ - Do you respawn, when everybody died?
+ - Do you respawn, after a certain time has passed?
+ - Do you respawn, when rest of team reaches a certain checkpoint?
+ - Are there any checkpoints, from which you restart, when the team died?
+
 ## Level-Design / Mission-Design
  - First Level starting in the SGC
   - Starting in the sleeping quarters
