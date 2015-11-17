@@ -20,6 +20,9 @@ We need to discuss the game's basic rules:
  - Do you respawn, after a certain time has passed?
  - Do you respawn, when rest of team reaches a certain checkpoint?
  - Are there any checkpoints, from which you restart, when the team died?
+ - Is it only possible to play the game with a full 4-player team or can bots fill up the team?
+ - Do we allow spectators/replays?
+ - Can the game be paused?
 
 ## Level-Design / Mission-Design
  - First Level starting in the SGC
