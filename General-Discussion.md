@@ -32,6 +32,9 @@ We need to discuss the game's basic rules:
   - Goa'uld raiding the SGC
   - Team must decide whether to destroy the energy source or repair the iris
 
+## Animation
+ - Might be worth thinking about getting these: https://www.youtube.com/watch?v=1p50E7M6QgA
+
 ## C++
 
 
