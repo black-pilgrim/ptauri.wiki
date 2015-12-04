@@ -35,9 +35,6 @@ We need to discuss the game's basic rules:
 ## Animation
  - Might be worth thinking about getting these: https://www.youtube.com/watch?v=1p50E7M6QgA
 
-## C++
-
-
 ## Modelling
 
 
