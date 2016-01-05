@@ -2,7 +2,7 @@ This site is for general discussion, such as:
 
 ## General Gameplay
  - 4-player coop shooter
- - 4 classes (Tech, Assault, Archaelogist, Medic)
+ - 4 classes (Tech, Assault, Archaelogist, Medic) :white_check_mark: 
   - Each class has one special ability (ultimate)
  - Maybe Multiplayer via Steam :white_check_mark: 
 
